@@ -1,108 +1,93 @@
 # Hey, I'm Daniyal 👋
 
-**Software Engineer · Backend · Platform Engineering · Observability**
+I'm a software engineer who enjoys building things, understanding how they work, and occasionally making them much more complicated than they needed to be.
 
-I'm a software engineer based in Bengaluru, India, currently working at **Lowe's India**.
+Currently, I'm an **Associate Software Engineer at Lowe's India**, where I mostly work around **backend systems, Kubernetes, platform engineering, and observability**.
 
-I enjoy building reliable backend systems, automating infrastructure, and figuring out how things work under the hood. Most of my work revolves around **Java, Kubernetes, distributed systems, observability, and developer tooling**.
+I'm also pursuing an **M.Tech in Artificial Intelligence from IIT Madras**, because apparently working full-time wasn't enough and I thought doing more mathematics and machine learning would be a good idea. 😄
 
-I also have a thing for mathematics and machine learning, so naturally I keep finding excuses to build MLOps projects on the side.
+### What I enjoy working on
 
----
+* ☕ **Backend engineering** with Java, Spring Boot and Micronaut
+* ☸️ **Kubernetes & platform engineering**
+* 📊 **Observability** with Grafana, Prometheus and VictoriaMetrics
+* 🛠️ Developer tooling and automation
+* 📨 Distributed systems and messaging with Kafka and RabbitMQ
+* 🤖 **Machine Learning & MLOps** — currently exploring this more seriously through my M.Tech
+* ☁️ Cloud infrastructure and everything that inevitably breaks at 2 AM
 
-### 🧑‍💻 What I work with
+I've spent a good amount of time building internal tooling, improving deployment workflows, working with Kubernetes-native testing, and making observability systems a little less painful to use.
 
-**Backend**
+### A few things I've built
 
-`Java` · `Spring Boot` · `Micronaut` · `Node.js`
+**🔭 Observability & Platform Tooling**
 
-**Platform & Infrastructure**
+I've worked on Grafana-based tooling, alert deduplication, ownership standardization, Kubernetes deployments, CI/CD migrations, and internal developer platforms.
 
-`Kubernetes` · `Docker` · `Helm` · `ArgoCD` · `Jenkins` · `Linux`
+**🧪 Kubernetes & Testing**
 
-**Observability**
+I've worked with TestKube OSS and built tooling around Kubernetes-native test execution and onboarding.
 
-`Grafana` · `Prometheus` · `VictoriaMetrics` · `vmagent` · `ELK` · `Micrometer` · `OpenTelemetry`
+**🤖 MLOps**
 
-**Data & Messaging**
+I'm experimenting with end-to-end ML workflows, model training, serving, experiment tracking, and deployment.
+One of my projects is an [MLOps PyTorch pipeline](https://github.com/dphilomath/mlops-pytorch-pipeline).
 
-`PostgreSQL` · `MongoDB` · `Kafka` · `RabbitMQ`
+**📈 Finsha Research**
 
-**Cloud**
+I previously worked as the technical lead for [Finsha Research](https://finsha.in), a Shariah-compliant stock research/advisory platform. I worked with a small team to build and deploy the product on Azure.
 
-`Azure` · `GCP`
+### Tech I spend most of my time with
 
-**Currently exploring**
+```text
+Java            Spring Boot       Micronaut
+Kubernetes      Docker            Helm
+Grafana         Prometheus        VictoriaMetrics
+PostgreSQL      MongoDB           Kafka
+RabbitMQ        OpenTelemetry     Micrometer
+Azure           GCP               Linux
+```
 
-`MLOps` · `Machine Learning` · `Distributed Systems` · `Cloud Native Architecture`
+And I'm currently spending more time with:
 
----
+```text
+Machine Learning     MLOps
+Distributed Systems  Cloud Native Architecture
+```
 
-### 🔧 Things I've built
+### 🎓 Education
 
-A few areas I've spent significant time working on:
+**M.Tech in Artificial Intelligence — IIT Madras**
+*Currently pursuing*
 
-* **Backend services** with Java/Spring Boot and Micronaut
-* **Kubernetes platforms** and deployment automation
-* **Observability tooling** around Grafana, Prometheus and VictoriaMetrics
-* **Custom Grafana tooling** for alert deduplication and ownership standardization
-* **CI/CD infrastructure** and migration of Jenkins workloads
-* **Developer tooling** around testing and Kubernetes
-* **MLOps pipelines** involving model training, serving and experiment workflows
-* **Real-time applications** using Node.js, Socket.IO and MongoDB
-* Various weekend projects where I learn something by breaking it first
+**B.Tech in Computer Science & Engineering — NIT Silchar**
 
----
+### 🏆 Some things I'm proud of
 
-### 🚀 A few projects
-
-| Project                    | What it is                                                                                |
-| -------------------------- | ----------------------------------------------------------------------------------------- |
-| **MLOps PyTorch Pipeline** | An end-to-end MLOps pipeline exploring reproducible ML workflows, training and deployment |
-| **Finsha Research**        | A Shariah-compliant stock research/advisory platform I helped build and lead              |
-| **TestKube tooling**       | Backend and platform tooling around Kubernetes-native test execution                      |
-| **Grafana tooling**        | Custom observability solutions for alert management and ownership                         |
-| **NITS-LAN-Proxy**         | A practical guide/tooling project born from solving a very real campus networking problem |
-| **Prattle / ChatApp**      | Real-time communication experiments using Node.js and Socket.IO                           |
-
----
-
-### 📚 Background
-
-🎓 **B.Tech in Computer Science & Engineering** — NIT Silchar
-
-💼 **Associate Software Engineer** — Lowe's India
-
-Previously worked on backend services, Kubernetes infrastructure, observability, CI/CD and internal developer platforms.
-
-I also spent time building **Finsha Research** as a part-time technical lead, working with a small team to take a product from idea to production.
-
----
-
-### 🏆 A few things I'm proud of
-
-* 🛠️ Built internal tooling used across engineering workflows
-* 📊 Built Grafana/observability solutions used to improve monitoring workflows
-* 🧪 Worked with Kubernetes-native testing and TestKube OSS
-* ☁️ Built and deployed cloud-native applications
+* 🛠️ Built internal engineering and observability tooling at Lowe's
+* 📊 Built custom Grafana solutions for real-world monitoring problems
+* 🧪 Contributed to tooling around TestKube OSS
+* ☸️ Worked extensively with Kubernetes and cloud infrastructure
 * 🏅 Received Lowe's **Raise the Roof** recognition for engineering contributions
-* 🔬 Continuously experimenting with ML and MLOps outside of my day job
+* 🤖 Currently combining my software engineering background with AI/ML through my M.Tech
+
+### Outside of work
+
+I like **mathematics, badminton, and building random things just to see if I can**.
+
+I also enjoy going down rabbit holes about distributed systems, infrastructure, and how seemingly simple systems become complicated at scale.
+
+Sometimes the best way to learn something is to build it yourself.
 
 ---
 
-### 🧠 Outside of code
+### Let's connect
 
-I like **mathematics, badminton, distributed systems, and understanding how complicated things work**.
-
-If I'm not debugging a Kubernetes cluster, there's a reasonable chance I'm building something that didn't need to exist.
-
----
-
-### 📫 Find me elsewhere
+If you're interested in backend engineering, Kubernetes, observability, MLOps, or just building things, feel free to reach out.
 
 [![GitHub](https://img.shields.io/badge/GitHub-dphilomath-181717?style=flat-square\&logo=github)](https://github.com/dphilomath)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniyal%20Mahmood-0A66C2?style=flat-square\&logo=linkedin)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniyal%20Mahmood-0A66C2?style=flat-square\&logo=linkedin)](https://linkedin.com/in/daniyal-mahmood)
 
 ---
 
-> **Build things. Break things. Understand why they broke. Build them better.**
+> **Build it. Break it. Figure out why.**
