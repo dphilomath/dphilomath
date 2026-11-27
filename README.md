@@ -2,7 +2,7 @@
 
 I'm a software engineer who enjoys building things, understanding how they work, and occasionally making them much more complicated than they needed to be.
 
-Currently, I'm an **Associate Software Engineer at Lowe's India**, where I mostly work around **backend systems, Kubernetes, platform engineering, and observability**.
+Currently, I'm an **Software Engineer at Lowe's India**, where I mostly work around **backend systems, Kubernetes, platform engineering, and observability**.
 
 I'm also pursuing an **M.Tech in Artificial Intelligence from IIT Madras**, because apparently working full-time wasn't enough and I thought doing more mathematics and machine learning would be a good idea. 😄
 
